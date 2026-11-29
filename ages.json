@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:32:12Z",
+  "generatedAt": "2026-11-29T01:04:53Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.45,
   "unresolvedPlayers": [
@@ -3689,7 +3689,7 @@
         "birthYear": 1978,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 47
+        "age": 48
       },
       {
         "name": "Darren Bradshaw",
@@ -6283,7 +6283,7 @@
         "birthYear": 1868,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 157
+        "age": 158
       },
       {
         "name": "Peter McLean",
@@ -7627,7 +7627,7 @@
         "birthYear": 1927,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Vic Garra",
@@ -10238,7 +10238,7 @@
         "birthYear": 1925,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 100
+        "age": 101
       },
       {
         "name": "Kevin Hart",
@@ -12401,7 +12401,7 @@
         "birthYear": 1955,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 70
+        "age": 71
       },
       {
         "name": "Robert Dutton",
@@ -19069,7 +19069,7 @@
         "birthYear": 1930,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Dick OBree",
@@ -20420,7 +20420,7 @@
         "birthYear": 1889,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 136
+        "age": 137
       },
       {
         "name": "Arthur Whitling",
@@ -20847,7 +20847,7 @@
         "birthYear": 1980,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 45
+        "age": 46
       },
       {
         "name": "Bradley Smith",
@@ -27244,7 +27244,7 @@
         "birthYear": 1941,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Ian Graham",
@@ -28462,7 +28462,7 @@
         "birthYear": 1921,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 104
+        "age": 105
       },
       {
         "name": "Lloyd Middleton",
@@ -32441,7 +32441,7 @@
         "birthYear": 1888,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 137
+        "age": 138
       },
       {
         "name": "Jim Fitzgerald",
@@ -32938,7 +32938,7 @@
         "birthYear": 1868,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 157
+        "age": 158
       },
       {
         "name": "Leo Healy",
@@ -32994,7 +32994,7 @@
         "birthYear": 1970,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 55
+        "age": 56
       },
       {
         "name": "Doug Long",
@@ -33085,7 +33085,7 @@
         "birthYear": 1892,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Clyde Helmer",
@@ -36795,7 +36795,7 @@
         "birthYear": 1990,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 35
+        "age": 36
       },
       {
         "name": "Jamaine Jones",
@@ -37229,7 +37229,7 @@
         "birthYear": 1919,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 106
+        "age": 107
       },
       {
         "name": "Max Atkin",
@@ -37992,7 +37992,7 @@
         "birthYear": 1876,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 149
+        "age": 150
       },
       {
         "name": "Ossie Calvert",
@@ -39785,7 +39785,7 @@
         "birthYear": 1991,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 34
+        "age": 35
       },
       {
         "name": "Will Brodie",
@@ -56510,7 +56510,7 @@
         "birthYear": 1909,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 116
+        "age": 117
       },
       {
         "name": "Ike Sellers",
@@ -57728,7 +57728,7 @@
         "birthYear": 1930,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Tom Magee",
@@ -60029,7 +60029,7 @@
         "birthYear": 1990,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 35
+        "age": 36
       },
       {
         "name": "Will Phillips",
@@ -73009,7 +73009,7 @@
         "birthYear": 1900,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 125
+        "age": 126
       },
       {
         "name": "Cyril Powell",
@@ -76085,7 +76085,7 @@
         "birthYear": 1936,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 89
+        "age": 90
       },
       {
         "name": "William Roberts",
@@ -80397,7 +80397,7 @@
         "birthYear": 1958,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 67
+        "age": 68
       },
       {
         "name": "Tom Lee",
@@ -82301,7 +82301,7 @@
         "birthYear": 1930,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Des Cole",
@@ -87605,7 +87605,7 @@
         "birthYear": 1978,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 47
+        "age": 48
       },
       {
         "name": "Tadhg Kennelly",
@@ -92981,7 +92981,7 @@
         "birthYear": 1934,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 91
+        "age": 92
       },
       {
         "name": "Neil McNeill",
@@ -95557,7 +95557,7 @@
         "birthYear": 1952,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 73
+        "age": 74
       },
       {
         "name": "Garry Cowmeadow",
@@ -99476,7 +99476,7 @@
         "birthYear": 1970,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 55
+        "age": 56
       },
       {
         "name": "Trent Cummings",
@@ -105361,7 +105361,7 @@
         "birthYear": 1919,
         "birthMonth": 11,
         "birthDay": 29,
-        "age": 106
+        "age": 107
       },
       {
         "name": "Col Witney",
