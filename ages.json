@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T01:04:53Z",
+  "generatedAt": "2026-11-30T01:52:11Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
-  "leagueAverageAge": 85.45,
+  "leagueAverageAge": 85.46,
   "unresolvedPlayers": [
     "Archer May",
     "Bailey J. Williams",
@@ -8908,7 +8908,7 @@
         "birthYear": 1928,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 97
+        "age": 98
       },
       {
         "name": "Kevin Bergin",
@@ -11918,7 +11918,7 @@
         "birthYear": 1877,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 148
+        "age": 149
       },
       {
         "name": "Barney Meadway",
@@ -14526,7 +14526,7 @@
         "birthYear": 1934,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 91
+        "age": 92
       },
       {
         "name": "Wayne Gordon",
@@ -14687,7 +14687,7 @@
         "birthYear": 1887,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 138
+        "age": 139
       },
       {
         "name": "Tom Wraith",
@@ -14806,7 +14806,7 @@
         "birthYear": 1997,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Bert Colechin",
@@ -17396,7 +17396,7 @@
         "birthYear": 1922,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 103
+        "age": 104
       },
       {
         "name": "Fred Stabb",
@@ -17837,7 +17837,7 @@
         "birthYear": 1905,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Bill Munn",
@@ -19405,7 +19405,7 @@
         "birthYear": 1913,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Bennie Le Sueur",
@@ -21959,7 +21959,7 @@
         "birthYear": 1924,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 101
+        "age": 102
       },
       {
         "name": "Paddy Walsh",
@@ -25130,7 +25130,7 @@
         "birthYear": 1895,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 130
+        "age": 131
       },
       {
         "name": "Billy Lynch",
@@ -29928,7 +29928,7 @@
         "birthYear": 1997,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Zac Dawson",
@@ -30789,7 +30789,7 @@
         "birthYear": 2001,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 24
+        "age": 25
       },
       {
         "name": "Phil Gilbert",
@@ -34576,7 +34576,7 @@
         "birthYear": 1882,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 143
+        "age": 144
       },
       {
         "name": "Jack Watt",
@@ -36641,7 +36641,7 @@
         "birthYear": 1905,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Charlie Dibbs",
@@ -37824,7 +37824,7 @@
         "birthYear": 1928,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 97
+        "age": 98
       },
       {
         "name": "Don OHara",
@@ -40310,7 +40310,7 @@
         "birthYear": 2006,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 19,
+        "age": 20,
         "source": "draftguru_gapfill"
       },
       {
@@ -44018,7 +44018,7 @@
         "birthYear": 1927,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Michael Collica",
@@ -46013,7 +46013,7 @@
         "birthYear": 1912,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 113
+        "age": 114
       },
       {
         "name": "Charlie Vanderbist",
@@ -46433,7 +46433,7 @@
         "birthYear": 1918,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 107
+        "age": 108
       },
       {
         "name": "Harold Daly",
@@ -47245,7 +47245,7 @@
         "birthYear": 1907,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 118
+        "age": 119
       },
       {
         "name": "Merv Yelland",
@@ -51617,7 +51617,7 @@
         "birthYear": 1912,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 113
+        "age": 114
       },
       {
         "name": "Frank Hanna",
@@ -51680,7 +51680,7 @@
         "birthYear": 1922,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 103
+        "age": 104
       },
       {
         "name": "Peter Brenchley",
@@ -52191,7 +52191,7 @@
         "birthYear": 1931,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Jim Sandral",
@@ -53066,7 +53066,7 @@
         "birthYear": 1963,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 62
+        "age": 63
       },
       {
         "name": "Craig Ellis",
@@ -62654,7 +62654,7 @@
         "birthYear": 1931,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Jack Lawrence",
@@ -67843,7 +67843,7 @@
         "birthYear": 1963,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 62
+        "age": 63
       },
       {
         "name": "Kane Lambert",
@@ -74647,7 +74647,7 @@
         "birthYear": 1901,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Fred Crapper",
@@ -74941,7 +74941,7 @@
         "birthYear": 1969,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 56
+        "age": 57
       },
       {
         "name": "Mark Pitura",
@@ -81958,7 +81958,7 @@
         "birthYear": 1910,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 115
+        "age": 116
       },
       {
         "name": "George Andrew",
@@ -82742,7 +82742,7 @@
         "birthYear": 1961,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Stephen Pirrie",
@@ -82987,7 +82987,7 @@
         "birthYear": 1921,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 104
+        "age": 105
       },
       {
         "name": "Danny Murnane",
@@ -85269,7 +85269,7 @@
         "birthYear": 1901,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Herbert Guthrie",
@@ -87423,7 +87423,7 @@
         "birthYear": 1956,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 69
+        "age": 70
       },
       {
         "name": "Stephen Wright",
@@ -89523,7 +89523,7 @@
         "birthYear": 1938,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 87
+        "age": 88
       },
       {
         "name": "Ian Davison",
@@ -96635,7 +96635,7 @@
         "birthYear": 1884,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 141
+        "age": 142
       },
       {
         "name": "Charlie Cameron",
@@ -96922,7 +96922,7 @@
         "birthYear": 1908,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Roy Cassidy",
@@ -97286,7 +97286,7 @@
         "birthYear": 1961,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Steven Hedley",
@@ -99266,7 +99266,7 @@
         "birthYear": 1961,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Damian Hampson",
@@ -99971,7 +99971,7 @@
         "birthYear": 1999,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 26
+        "age": 27
       },
       {
         "name": "John Jillard",
@@ -100517,7 +100517,7 @@
         "birthYear": 1907,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 118
+        "age": 119
       },
       {
         "name": "Ian Hampshire",
@@ -100748,7 +100748,7 @@
         "birthYear": 1945,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 80
+        "age": 81
       },
       {
         "name": "Adam Treloar",
@@ -101385,7 +101385,7 @@
         "birthYear": 1913,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Simon Cox",
@@ -106096,7 +106096,7 @@
         "birthYear": 1905,
         "birthMonth": 11,
         "birthDay": 30,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Jack Webb",
