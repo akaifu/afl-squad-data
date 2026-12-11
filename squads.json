@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:42:47Z",
+  "generatedAt": "2026-12-11T09:58:29Z",
   "clubs": {
     "adelaide": {
       "name": "Adelaide",
@@ -1940,8 +1940,8 @@
       "players": [
         {
           "num": 1,
-          "name": "Rhys Stanley",
-          "pos": "RUC",
+          "name": "Toby Greene",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -1989,7 +1989,7 @@
         },
         {
           "num": 8,
-          "name": "Jake Kolodjashnij",
+          "name": "Jordan Ridley",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -2003,7 +2003,7 @@
         },
         {
           "num": 10,
-          "name": "Mitch Knevitt",
+          "name": "Lachlan Hicks",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -2017,8 +2017,8 @@
         },
         {
           "num": 12,
-          "name": "Jack Bowes",
-          "pos": "MID",
+          "name": "Rowan Marshall",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         },
@@ -2037,13 +2037,6 @@
           "profileUrl": null
         },
         {
-          "num": 15,
-          "name": "George Stevens",
-          "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
           "num": 16,
           "name": "Sam De Koning",
           "pos": "DEF",
@@ -2054,13 +2047,6 @@
           "num": 17,
           "name": "Lawson Humphries",
           "pos": "DEF",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 18,
-          "name": "Tyson Stengle",
-          "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },
@@ -2101,8 +2087,8 @@
         },
         {
           "num": 24,
-          "name": "Jed Bews",
-          "pos": "DEF",
+          "name": "Zach Stevens",
+          "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },
@@ -2123,7 +2109,7 @@
         {
           "num": 27,
           "name": "Nicholas Driscoll",
-          "pos": "FWD",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -2152,6 +2138,13 @@
           "num": 31,
           "name": "Keighton Matofai-Forbes",
           "pos": "DEF",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
+          "num": 31,
+          "name": "Charlie Robbins",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -2212,6 +2205,13 @@
           "profileUrl": null
         },
         {
+          "num": 40,
+          "name": "Max Downes",
+          "pos": "MID",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 41,
           "name": "Cillian Burke",
           "pos": "DEF",
@@ -2242,7 +2242,7 @@
         {
           "num": 46,
           "name": "Mark Blicavs",
-          "pos": "MID",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         }
