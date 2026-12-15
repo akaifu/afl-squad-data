@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:53:14Z",
+  "generatedAt": "2026-12-15T14:54:07Z",
   "clubs": {
     "adelaide": {
       "name": "Adelaide",
@@ -4208,8 +4208,8 @@
         },
         {
           "num": 3,
-          "name": "Dion Prestia",
-          "pos": "MID",
+          "name": "Sam Grlj",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -4245,6 +4245,13 @@
           "num": 8,
           "name": "Jonty Faull",
           "pos": "FWD",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
+          "num": 9,
+          "name": "Sam Cumming",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -4319,6 +4326,13 @@
           "profileUrl": null
         },
         {
+          "num": 20,
+          "name": "Kieren Briggs",
+          "pos": "RUC",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 21,
           "name": "Noah Balta",
           "pos": "DEF",
@@ -4327,7 +4341,7 @@
         },
         {
           "num": 22,
-          "name": "Sam Cumming",
+          "name": "Nathan O'Driscoll",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -4336,13 +4350,6 @@
           "num": 23,
           "name": "Judson Clarke",
           "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 24,
-          "name": "Sam Grlj",
-          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -4389,9 +4396,16 @@
           "profileUrl": null
         },
         {
-          "num": 32,
-          "name": "Samson Ryan",
+          "num": 31,
+          "name": "Harry Van Hattum",
           "pos": "RUC",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
+          "num": 32,
+          "name": "Noah Williams",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -4411,14 +4425,7 @@
         },
         {
           "num": 35,
-          "name": "Nathan Broad",
-          "pos": "DEF",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 36,
-          "name": "James Trezise",
+          "name": "Kye Annand",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -4432,14 +4439,7 @@
         },
         {
           "num": 40,
-          "name": "Tyler Sonsie",
-          "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 41,
-          "name": "Kye Annand",
+          "name": "Harry Franz",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -4447,13 +4447,6 @@
         {
           "num": 42,
           "name": "Mykelti Lefau",
-          "pos": "FWD",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 43,
-          "name": "Liam Fawcett",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -4487,6 +4480,13 @@
           "profileUrl": null
         },
         {
+          "num": 47,
+          "name": "Evan Boyle",
+          "pos": "DEF",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 48,
           "name": "Steely Green",
           "pos": "FWD",
@@ -4495,8 +4495,8 @@
         },
         {
           "num": 49,
-          "name": "Kaleb Smith",
-          "pos": "DEF",
+          "name": "Cameron Maynard",
+          "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },

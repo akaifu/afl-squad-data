@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:58:07Z",
+  "generatedAt": "2026-12-15T14:59:10Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.49,
   "unresolvedPlayers": [
@@ -8,16 +8,20 @@
     "Ben Murphy",
     "Benny Barrett",
     "Brayden George",
+    "Cameron Maynard",
     "Charlie Robbins",
     "Christopher Scerri",
     "Cillian Bourke",
     "Cillian Burke",
     "Eamonn Armstrong",
     "Elliott Himmelberg",
+    "Evan Boyle",
     "Finlay Macrae",
     "Harrison Jones",
     "Harrison Petty",
     "Harry DeMattia",
+    "Harry Franz",
+    "Harry Van Hattum",
     "Iliro Smit",
     "Indy Cotton",
     "Jacob Moss",
@@ -28,6 +32,7 @@
     "Jordan Ridley",
     "Joshua Draper",
     "Kalani White",
+    "Kieren Briggs",
     "Kobe McDonald",
     "Lachlan Hicks",
     "Lachy Brewer",
@@ -38,10 +43,12 @@
     "Matthew Carroll",
     "Max Downes",
     "Mitchell Hinge",
+    "Nathan O'Driscoll",
     "Nathan Wardius",
     "Nicholas Driscoll",
     "Nicholas Madden",
     "Noah Chamberlain",
+    "Noah Williams",
     "Oliver Greeves",
     "Ollie Murphy",
     "Oscar Berry",
@@ -724,7 +731,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Jared Petrenko",
@@ -4085,7 +4092,7 @@
         "birthYear": 1983,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 42
+        "age": 43
       },
       {
         "name": "Mil Hanna",
@@ -6101,7 +6108,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Steven Da Rui",
@@ -14834,7 +14841,7 @@
         "birthYear": 1999,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 26
+        "age": 27
       },
       {
         "name": "Ken Bennett",
@@ -15324,7 +15331,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Tyson Lane",
@@ -17060,7 +17067,7 @@
         "birthYear": 1961,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Michael Lockman",
@@ -21483,7 +21490,7 @@
         "birthYear": 1890,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 135
+        "age": 136
       },
       {
         "name": "Damien Hardwick",
@@ -22302,7 +22309,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Gary Parkes",
@@ -28504,7 +28511,7 @@
         "birthYear": 1931,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 94
+        "age": 95
       },
       {
         "name": "John Booth",
@@ -31559,7 +31566,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Terry Bright",
@@ -33533,7 +33540,7 @@
         "birthYear": 1953,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 72
+        "age": 73
       },
       {
         "name": "Jim Warren",
@@ -36984,7 +36991,7 @@
         "birthYear": 1928,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 97
+        "age": 98
       },
       {
         "name": "John Goldsmith",
@@ -37607,7 +37614,7 @@
         "birthYear": 1955,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 70
+        "age": 71
       },
       {
         "name": "Leo King",
@@ -40380,7 +40387,7 @@
         "birthYear": 1993,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Josh Kelly",
@@ -41255,7 +41262,7 @@
         "birthYear": 2006,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 19
+        "age": 20
       },
       {
         "name": "Tendai Mzungu",
@@ -42478,7 +42485,7 @@
         "birthYear": 1953,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 72
+        "age": 73
       },
       {
         "name": "Alle De Wolde",
@@ -42695,7 +42702,7 @@
         "birthYear": 1935,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 90
+        "age": 91
       },
       {
         "name": "Dean Anderson",
@@ -45285,7 +45292,7 @@
         "birthYear": 1924,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 101
+        "age": 102
       },
       {
         "name": "Keith Molloy",
@@ -46216,7 +46223,7 @@
         "birthYear": 1920,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 105
+        "age": 106
       },
       {
         "name": "Jim Maguire",
@@ -48036,7 +48043,7 @@
         "birthYear": 1936,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 89
+        "age": 90
       },
       {
         "name": "Wayne Athorne",
@@ -48551,7 +48558,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Bryan Kenneally",
@@ -58426,7 +58433,7 @@
         "birthYear": 1928,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 97
+        "age": 98
       },
       {
         "name": "Luke Davies-Uniacke",
@@ -65314,7 +65321,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Graeme Taggart",
@@ -67262,7 +67269,7 @@
         "birthYear": 1940,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 85
+        "age": 86
       },
       {
         "name": "Trent Cotchin",
@@ -69579,7 +69586,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Kevin Smith",
@@ -69915,7 +69922,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Graham Polak",
@@ -71826,7 +71833,7 @@
         "birthYear": 1961,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 64
+        "age": 65
       },
       {
         "name": "John Rombotis",
@@ -76463,7 +76470,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Hunter Clark",
@@ -76890,7 +76897,7 @@
         "birthYear": 1959,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 66
+        "age": 67
       },
       {
         "name": "Ben McEvoy",
@@ -77464,7 +77471,7 @@
         "birthYear": 1938,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 87
+        "age": 88
       },
       {
         "name": "Mattaes Phillipou",
@@ -80236,7 +80243,7 @@
         "birthYear": 1963,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 62
+        "age": 63
       },
       {
         "name": "Brett Cook",
@@ -80334,7 +80341,7 @@
         "birthYear": 1927,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Jim Wandin",
@@ -84933,7 +84940,7 @@
         "birthYear": 1877,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 148
+        "age": 149
       },
       {
         "name": "Dan OBrien",
@@ -87878,7 +87885,7 @@
         "birthYear": 1904,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 121
+        "age": 122
       },
       {
         "name": "Steve Hoffman",
@@ -88837,7 +88844,7 @@
         "birthYear": 1945,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 80
+        "age": 81
       },
       {
         "name": "Alex Kerr",
@@ -92421,7 +92428,7 @@
         "birthYear": 1953,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 72
+        "age": 73
       },
       {
         "name": "Jon Hummel",
@@ -101035,7 +101042,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Hayden Crozier",
@@ -103135,7 +103142,7 @@
         "birthYear": 1963,
         "birthMonth": 12,
         "birthDay": 15,
-        "age": 62
+        "age": 63
       },
       {
         "name": "Stephen Lunn",
