@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:54:07Z",
+  "generatedAt": "2026-12-16T09:05:03Z",
   "clubs": {
     "adelaide": {
       "name": "Adelaide",
@@ -1322,7 +1322,7 @@
         },
         {
           "num": 5,
-          "name": "Elijah Tsatas",
+          "name": "Nic Martin",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -1336,7 +1336,7 @@
         },
         {
           "num": 7,
-          "name": "Zach Merrett",
+          "name": "Ethan Drever",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -1364,7 +1364,7 @@
         },
         {
           "num": 11,
-          "name": "Jade Gresham",
+          "name": "Archie Elliott",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -1378,15 +1378,15 @@
         },
         {
           "num": 13,
-          "name": "Nik Cox",
-          "pos": "MID",
+          "name": "Keidean Coleman",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 14,
-          "name": "Jordan Ridley",
-          "pos": "DEF",
+          "name": "Jack Bowes",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -1420,8 +1420,8 @@
         },
         {
           "num": 19,
-          "name": "Kayle Gerreyn",
-          "pos": "DEF",
+          "name": "Harvie Cooke",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -1532,8 +1532,8 @@
         },
         {
           "num": 35,
-          "name": "Matt Guelfi",
-          "pos": "FWD",
+          "name": "Tyler Sellers",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -1546,8 +1546,8 @@
         },
         {
           "num": 37,
-          "name": "Nic Martin",
-          "pos": "MID",
+          "name": "Jack Pickett",
+          "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },
@@ -1574,7 +1574,7 @@
         },
         {
           "num": 41,
-          "name": "Saad El-Hawli",
+          "name": "Bailey Banfield",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -1587,6 +1587,13 @@
           "profileUrl": null
         },
         {
+          "num": 43,
+          "name": "Nathan Kreuger",
+          "pos": "DEF",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 44,
           "name": "Archer Day-Wicks",
           "pos": "FWD",
@@ -1595,22 +1602,22 @@
         },
         {
           "num": 45,
-          "name": "Thomas Edwards",
-          "pos": "FWD",
+          "name": "Blake Justice",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 46,
           "name": "Lachlan Blakiston",
-          "pos": "DEF",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         },
         {
-          "num": 48,
-          "name": "Liam McMahon",
-          "pos": "FWD",
+          "num": 47,
+          "name": "Boston Dowling",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         }
@@ -2051,6 +2058,13 @@
           "profileUrl": null
         },
         {
+          "num": 18,
+          "name": "Anthony Long",
+          "pos": "FWD",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 19,
           "name": "Jack Martin",
           "pos": "FWD",
@@ -2131,13 +2145,6 @@
           "num": 30,
           "name": "Tom Atkins",
           "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 31,
-          "name": "Keighton Matofai-Forbes",
-          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -4116,7 +4123,7 @@
         },
         {
           "num": 39,
-          "name": "Mitch Zadow",
+          "name": "Mitchell Zadow",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -4431,6 +4438,13 @@
           "profileUrl": null
         },
         {
+          "num": 36,
+          "name": "Arki Butler",
+          "pos": "FWD",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
           "num": 38,
           "name": "Tom Sims",
           "pos": "FWD",
@@ -4468,13 +4482,6 @@
         {
           "num": 46,
           "name": "Patrick Carr",
-          "pos": "RUC",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 47,
-          "name": "Oliver Hayes-Brown",
           "pos": "RUC",
           "playerId": null,
           "profileUrl": null
@@ -5212,8 +5219,8 @@
         },
         {
           "num": 10,
-          "name": "Tyler Brockman",
-          "pos": "FWD",
+          "name": "Heath Mellody",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -5247,14 +5254,14 @@
         },
         {
           "num": 15,
-          "name": "Jamie Cripps",
-          "pos": "FWD",
+          "name": "Jack Viney",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 16,
-          "name": "Matthew Owies",
+          "name": "Harper Banfield",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -5310,8 +5317,8 @@
         },
         {
           "num": 24,
-          "name": "Harvey Johnston",
-          "pos": "FWD",
+          "name": "Trent Rivers",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -5345,15 +5352,15 @@
         },
         {
           "num": 29,
-          "name": "Clay Hall",
-          "pos": "MID",
+          "name": "Jake Soutar",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 30,
-          "name": "Harry Barnett",
-          "pos": "RUC",
+          "name": "Marcus Herbert",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -5380,8 +5387,8 @@
         },
         {
           "num": 34,
-          "name": "Jack Williams",
-          "pos": "FWD",
+          "name": "Cody Lee",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -5477,13 +5484,6 @@
           "profileUrl": null
         },
         {
-          "num": 48,
-          "name": "Harry Schoenberg",
-          "pos": "FWD",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
           "num": 49,
           "name": "Jake Miles-Wrency",
           "pos": "DEF",
@@ -5494,13 +5494,6 @@
           "num": 50,
           "name": "Oliver Francou",
           "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 51,
-          "name": "Marcus Herbert",
-          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         }
@@ -5514,8 +5507,8 @@
       "players": [
         {
           "num": 1,
-          "name": "Adam Treloar",
-          "pos": "FWD",
+          "name": "Zak Butters",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -5557,7 +5550,7 @@
         {
           "num": 7,
           "name": "Rory Lobb",
-          "pos": "RUC",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -5591,14 +5584,14 @@
         },
         {
           "num": 12,
-          "name": "Harvey Gallagher",
-          "pos": "MID",
+          "name": "Jordon Butts",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 13,
-          "name": "Oskar Baker",
+          "name": "Khaled El-Souki",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -5626,8 +5619,8 @@
         },
         {
           "num": 17,
-          "name": "Nick Coffield",
-          "pos": "DEF",
+          "name": "Finn Maginness",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -5648,13 +5641,6 @@
         {
           "num": 20,
           "name": "Ed Richards",
-          "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 21,
-          "name": "Tom Liberatore",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -5717,8 +5703,8 @@
         },
         {
           "num": 30,
-          "name": "Lachlan McNeil",
-          "pos": "MID",
+          "name": "Hudson O'Keeffe",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         },
@@ -5779,15 +5765,15 @@
           "profileUrl": null
         },
         {
-          "num": 40,
-          "name": "Lachlan Smith",
-          "pos": "RUC",
+          "num": 39,
+          "name": "Jack Riding",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
         {
-          "num": 41,
-          "name": "Zac Walker",
+          "num": 40,
+          "name": "Sam Devers",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -5800,16 +5786,16 @@
           "profileUrl": null
         },
         {
-          "num": 43,
-          "name": "Ryan Gardner",
-          "pos": "DEF",
+          "num": 44,
+          "name": "Tim English",
+          "pos": "RUC",
           "playerId": null,
           "profileUrl": null
         },
         {
-          "num": 44,
-          "name": "Tim English",
-          "pos": "RUC",
+          "num": 45,
+          "name": "Cooper Craig-Peters",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         }
