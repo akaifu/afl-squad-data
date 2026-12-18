@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:23:43Z",
+  "generatedAt": "2026-12-18T23:23:55Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.52,
   "unresolvedPlayers": [
@@ -29,7 +29,7 @@
     "Cody Walker",
     "Cooper Craig-Peters",
     "Darragh Joyce",
-    "Douglas Cochrane",
+    "Dougie Cochrane",
     "Eamonn Armstrong",
     "Elijah Tsatas",
     "Elliott Himmelberg",
@@ -55,6 +55,7 @@
     "Hudson O'Keeffe",
     "Iliro Smit",
     "Indy Cotton",
+    "Interview Interview Our Newest",
     "Isaac Keeler",
     "Jack Bowes",
     "Jack Pickett",
@@ -104,6 +105,7 @@
     "Nicholas Driscoll",
     "Nicholas Madden",
     "Nick Blakey",
+    "Noah Byrne",
     "Noah Chamberlain",
     "Noah Williams",
     "Oliver Greeves",
@@ -772,7 +774,7 @@
         "birthYear": 2000,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 25
+        "age": 26
       },
       {
         "name": "Jason Torney",
@@ -1885,7 +1887,7 @@
         "birthYear": 1974,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 51
+        "age": 52
       },
       {
         "name": "Lance Picioane",
@@ -2757,7 +2759,7 @@
         "birthYear": 2006,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 19
+        "age": 20
       },
       {
         "name": "Anthony Corrie",
@@ -5960,7 +5962,7 @@
         "birthYear": 1872,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 153
+        "age": 154
       },
       {
         "name": "Ian Aitken",
@@ -9796,7 +9798,7 @@
         "birthYear": 1879,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 146
+        "age": 147
       },
       {
         "name": "Henry Whight",
@@ -14698,7 +14700,7 @@
         "birthYear": 1973,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 52
+        "age": 53
       },
       {
         "name": "Shane Woewodin",
@@ -17533,7 +17535,7 @@
         "birthYear": 1963,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 62
+        "age": 63
       },
       {
         "name": "Andrew Tranquilli",
@@ -27136,7 +27138,7 @@
         "birthYear": 1888,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 137
+        "age": 138
       },
       {
         "name": "Dick Bayford",
@@ -28606,7 +28608,7 @@
         "birthYear": 1958,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 67
+        "age": 68
       },
       {
         "name": "Brian Brown",
@@ -29798,7 +29800,7 @@
         "birthYear": 1987,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 38
+        "age": 39
       },
       {
         "name": "Matthew Taberner",
@@ -31093,7 +31095,7 @@
         "birthYear": 1968,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 57
+        "age": 58
       },
       {
         "name": "Keren Ugle",
@@ -36826,7 +36828,7 @@
         "birthYear": 1979,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 46
+        "age": 47
       },
       {
         "name": "Cameron Thurley",
@@ -39990,7 +39992,7 @@
         "birthYear": 1987,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 38
+        "age": 39
       },
       {
         "name": "Kyal Horsley",
@@ -45202,7 +45204,7 @@
         "birthYear": 1973,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 52
+        "age": 53
       },
       {
         "name": "Brett OFarrell",
@@ -47785,7 +47787,7 @@
         "birthYear": 1912,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 113
+        "age": 114
       },
       {
         "name": "Frank Luckins",
@@ -55734,7 +55736,7 @@
         "birthYear": 1888,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 137
+        "age": 138
       },
       {
         "name": "Archie Pratt",
@@ -59694,7 +59696,7 @@
         "birthYear": 1931,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Ray Johnston",
@@ -63089,7 +63091,7 @@
         "birthYear": 1937,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Jim Little",
@@ -66826,7 +66828,7 @@
         "birthYear": 2000,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 25
+        "age": 26
       },
       {
         "name": "Stephen Carter",
@@ -76337,7 +76339,7 @@
         "birthYear": 1950,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 75
+        "age": 76
       },
       {
         "name": "Brian Walsh",
@@ -82014,7 +82016,7 @@
         "birthYear": 1918,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 107
+        "age": 108
       },
       {
         "name": "Tony Richardson",
@@ -85017,7 +85019,7 @@
         "birthYear": 1886,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 139
+        "age": 140
       },
       {
         "name": "Ted Alcorn",
@@ -89985,7 +89987,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Ben Hair",
@@ -90566,7 +90568,7 @@
         "birthYear": 1950,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 75
+        "age": 76
       },
       {
         "name": "Michael Smith",
@@ -93058,7 +93060,7 @@
         "birthYear": 2002,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 23
+        "age": 24
       },
       {
         "name": "Johnny Davis",
@@ -95186,7 +95188,7 @@
         "birthYear": 1970,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 55
+        "age": 56
       },
       {
         "name": "Shayne Smith",
@@ -97139,7 +97141,7 @@
         "birthYear": 1933,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 92
+        "age": 93
       },
       {
         "name": "Jimmy Cairns",
@@ -100692,7 +100694,7 @@
         "birthYear": 1969,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 56
+        "age": 57
       },
       {
         "name": "Taylor Duryea",
@@ -101098,7 +101100,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 18,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Lachlan Bramble",

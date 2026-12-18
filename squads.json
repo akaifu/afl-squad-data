@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:19:09Z",
+  "generatedAt": "2026-12-18T23:18:59Z",
   "clubs": {
     "adelaide": {
       "name": "Adelaide",
@@ -592,6 +592,13 @@
         {
           "num": 40,
           "name": "Jack Payne",
+          "pos": "DEF",
+          "playerId": null,
+          "profileUrl": null
+        },
+        {
+          "num": 41,
+          "name": "Noah Byrne",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -3516,6 +3523,13 @@
           "pos": "RUC",
           "playerId": null,
           "profileUrl": null
+        },
+        {
+          "num": 12,
+          "name": "Interview Interview Our Newest",
+          "pos": "DEF",
+          "playerId": null,
+          "profileUrl": null
         }
       ]
     },
@@ -3892,7 +3906,7 @@
         },
         {
           "num": 10,
-          "name": "Douglas Cochrane",
+          "name": "Dougie Cochrane",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
