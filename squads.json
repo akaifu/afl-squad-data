@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:46:28Z",
+  "generatedAt": "2026-12-20T23:03:50Z",
   "clubs": {
     "adelaide": {
       "name": "Adelaide",
@@ -3197,7 +3197,7 @@
       "players": [
         {
           "num": 1,
-          "name": "Steven May",
+          "name": "Mitchell Harris",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -3226,13 +3226,6 @@
         {
           "num": 6,
           "name": "Caleb Windsor",
-          "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 7,
-          "name": "Jack Viney",
           "pos": "MID",
           "playerId": null,
           "profileUrl": null
@@ -3309,8 +3302,8 @@
         },
         {
           "num": 18,
-          "name": "Jake Melksham",
-          "pos": "FWD",
+          "name": "Lochie Burrows",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -3344,21 +3337,21 @@
         },
         {
           "num": 23,
-          "name": "Shane McAdam",
+          "name": "Zane Duursma",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 24,
-          "name": "Trent Rivers",
-          "pos": "DEF",
+          "name": "Will McLachlan",
+          "pos": "FWD",
           "playerId": null,
           "profileUrl": null
         },
         {
           "num": 25,
-          "name": "Tom McDonald",
+          "name": "Bodie Ryan",
           "pos": "DEF",
           "playerId": null,
           "profileUrl": null
@@ -3386,8 +3379,8 @@
         },
         {
           "num": 29,
-          "name": "Tom Campbell",
-          "pos": "RUC",
+          "name": "Ben Forster",
+          "pos": "DEF",
           "playerId": null,
           "profileUrl": null
         },
@@ -3415,13 +3408,6 @@
         {
           "num": 33,
           "name": "Latrelle Pickett",
-          "pos": "FWD",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 34,
-          "name": "Kalani White",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null
@@ -3463,8 +3449,8 @@
         },
         {
           "num": 40,
-          "name": "Riley Onley",
-          "pos": "DEF",
+          "name": "Kaie Sullivan",
+          "pos": "MID",
           "playerId": null,
           "profileUrl": null
         },
@@ -3476,29 +3462,8 @@
           "profileUrl": null
         },
         {
-          "num": 42,
-          "name": "Aidan Johnson",
-          "pos": "RUC",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 43,
-          "name": "Jack Henderson",
-          "pos": "MID",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
           "num": 44,
           "name": "Luker Kentfield",
-          "pos": "FWD",
-          "playerId": null,
-          "profileUrl": null
-        },
-        {
-          "num": 45,
-          "name": "Andy Moniz-Wakefield",
           "pos": "FWD",
           "playerId": null,
           "profileUrl": null

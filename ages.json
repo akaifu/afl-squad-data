@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:51:20Z",
+  "generatedAt": "2026-12-20T23:08:55Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.53,
   "unresolvedPlayers": [
@@ -14,8 +14,10 @@
     "Arki Butler",
     "Bailey Banfield",
     "Bailey J. Williams",
+    "Ben Forster",
     "Ben Murphy",
     "Blake Justice",
+    "Bodie Ryan",
     "Boston Dowling",
     "Brady Wright",
     "Cameron Maynard",
@@ -78,7 +80,7 @@
     "Joshua Draper",
     "Joshua Edwards",
     "Kai Parker",
-    "Kalani White",
+    "Kaie Sullivan",
     "Kallan Dawson",
     "Keidean Coleman",
     "Khaled El-Souki",
@@ -90,6 +92,7 @@
     "Lachy Brewer",
     "Leonardo Lombard",
     "Liam Hetherton",
+    "Lochie Burrows",
     "Luke Lloyd",
     "Luke Pedlar",
     "Marcus Prasad",
@@ -97,6 +100,7 @@
     "Matthew Carroll",
     "Max Downes",
     "Mitch Knevitt",
+    "Mitchell Harris",
     "Mitchell Hinge",
     "Mitchell Zadow",
     "Nathan Kreuger",
@@ -123,19 +127,20 @@
     "Seb Marsic",
     "Toby Greene",
     "Toby Whan",
-    "Tom Campbell",
     "Trent Rivers",
     "Tyler Sellers",
     "Wil Antrobus",
     "Wil Malady",
     "Wil Parker",
+    "Will McLachlan",
     "William Edwards",
     "William Green",
     "William Hayes",
     "William McCabe",
     "Zach Stevens",
     "Zak Butters",
-    "Zak Evans"
+    "Zak Evans",
+    "Zane Duursma"
   ],
   "clubs": {
     "adelaide": [
@@ -1201,7 +1206,7 @@
         "birthYear": 1982,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 43
+        "age": 44
       },
       {
         "name": "Nick Pesch",
@@ -3634,7 +3639,7 @@
         "birthYear": 1986,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 39
+        "age": 40
       },
       {
         "name": "Stephen Wrigley",
@@ -5717,7 +5722,7 @@
         "birthYear": 1998,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 27
+        "age": 28
       },
       {
         "name": "Bill McNamara",
@@ -6886,7 +6891,7 @@
         "birthYear": 1984,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 41
+        "age": 42
       },
       {
         "name": "Joe Shortill",
@@ -7852,7 +7857,7 @@
         "birthYear": 2002,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 23
+        "age": 24
       },
       {
         "name": "Orazio Fantasia",
@@ -9357,7 +9362,7 @@
         "birthYear": 1933,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 92
+        "age": 93
       },
       {
         "name": "Graham McColl",
@@ -11513,7 +11518,7 @@
         "birthYear": 1934,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 91
+        "age": 92
       },
       {
         "name": "Keith Robinson",
@@ -16527,7 +16532,7 @@
         "birthYear": 1984,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 41
+        "age": 42
       },
       {
         "name": "Chad Morrison",
@@ -27467,7 +27472,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Rupe Benstead",
@@ -30745,7 +30750,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 53
+        "age": 54
       },
       {
         "name": "David Muir",
@@ -35582,7 +35587,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Les Batty",
@@ -38732,7 +38737,7 @@
         "birthYear": 1875,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 150
+        "age": 151
       },
       {
         "name": "Joe Kelly",
@@ -41452,7 +41457,7 @@
         "birthYear": 1947,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 78
+        "age": 79
       },
       {
         "name": "Kelvin Moore",
@@ -45519,7 +45524,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Max Ramsden",
@@ -46667,7 +46672,7 @@
         "birthYear": 1903,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 122
+        "age": 123
       },
       {
         "name": "Bernie Trafford",
@@ -47192,7 +47197,7 @@
         "birthYear": 1986,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 39
+        "age": 40
       },
       {
         "name": "Sam Grimley",
@@ -50178,7 +50183,7 @@
         "birthYear": 2000,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 25
+        "age": 26
       },
       {
         "name": "Judd McVee",
@@ -52166,7 +52171,7 @@
         "birthYear": 1968,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 57
+        "age": 58
       },
       {
         "name": "Dean Irving",
@@ -58008,14 +58013,6 @@
         "source": "draftguru_gapfill"
       },
       {
-        "name": "Riley Onley",
-        "birthYear": 2007,
-        "birthMonth": 3,
-        "birthDay": 30,
-        "age": 19,
-        "source": "draftguru_gapfill"
-      },
-      {
         "name": "Max Mapley",
         "birthYear": 2005,
         "birthMonth": 10,
@@ -59927,7 +59924,7 @@
         "birthYear": 1957,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 68
+        "age": 69
       },
       {
         "name": "Shannon Motlop",
@@ -60298,7 +60295,7 @@
         "birthYear": 1964,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 61
+        "age": 62
       },
       {
         "name": "Ed Lower",
@@ -61558,7 +61555,7 @@
         "birthYear": 2005,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 20
+        "age": 21
       },
       {
         "name": "Bert Peters",
@@ -61677,7 +61674,7 @@
         "birthYear": 1921,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 104
+        "age": 105
       },
       {
         "name": "Reg Grant",
@@ -62174,7 +62171,7 @@
         "birthYear": 1912,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 113
+        "age": 114
       },
       {
         "name": "Syd McGain",
@@ -66723,7 +66720,7 @@
         "birthYear": 1994,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 31
+        "age": 32
       },
       {
         "name": "Quinton Narkle",
@@ -67255,7 +67252,7 @@
         "birthYear": 1984,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 41
+        "age": 42
       },
       {
         "name": "Will Snelling",
@@ -69399,7 +69396,7 @@
         "birthYear": 1933,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 92
+        "age": 93
       },
       {
         "name": "Bob Heard",
@@ -80721,7 +80718,7 @@
         "birthYear": 2002,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 23
+        "age": 24
       },
       {
         "name": "Harold Brown",
@@ -82898,7 +82895,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Bill Angwin",
@@ -86027,7 +86024,7 @@
         "birthYear": 1877,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 148
+        "age": 149
       },
       {
         "name": "Harold Stewart",
@@ -86195,7 +86192,7 @@
         "birthYear": 1883,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 142
+        "age": 143
       },
       {
         "name": "Joe Marchant",
@@ -88356,7 +88353,7 @@
         "birthYear": 1928,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 97
+        "age": 98
       },
       {
         "name": "Jim Dorgan",
@@ -88958,7 +88955,7 @@
         "birthYear": 2000,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 25
+        "age": 26
       },
       {
         "name": "Harold Alexander",
@@ -91632,7 +91629,7 @@
         "birthYear": 1945,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 80
+        "age": 81
       },
       {
         "name": "Terry Daniher",
@@ -91807,7 +91804,7 @@
         "birthYear": 1904,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 121
+        "age": 122
       },
       {
         "name": "John Bowe",
@@ -96714,7 +96711,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Jack Main",
@@ -97819,7 +97816,7 @@
         "birthYear": 1961,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Mitchell White",
@@ -102934,7 +102931,7 @@
         "birthYear": 1998,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 27
+        "age": 28
       },
       {
         "name": "Josh Dolan",
@@ -105538,7 +105535,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Frank Nielsen",
@@ -105769,7 +105766,7 @@
         "birthYear": 1995,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 30
+        "age": 31
       },
       {
         "name": "Louis Butler",
@@ -105783,7 +105780,7 @@
         "birthYear": 1903,
         "birthMonth": 12,
         "birthDay": 20,
-        "age": 122
+        "age": 123
       },
       {
         "name": "Wally White",
