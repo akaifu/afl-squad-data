@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:02:00Z",
+  "generatedAt": "2026-12-23T00:13:20Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.54,
   "unresolvedPlayers": [
@@ -6114,7 +6114,7 @@
         "birthYear": 1872,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 153
+        "age": 154
       },
       {
         "name": "Alick Barningham",
@@ -6982,7 +6982,7 @@
         "birthYear": 1955,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 70
+        "age": 71
       },
       {
         "name": "Elijah Hollands",
@@ -9124,7 +9124,7 @@
         "birthYear": 1892,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Jack Scobie",
@@ -12682,7 +12682,7 @@
         "birthYear": 1974,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 51
+        "age": 52
       },
       {
         "name": "Jock McHale",
@@ -14327,7 +14327,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Mac Holten",
@@ -15685,7 +15685,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Keith Stackpole",
@@ -20102,7 +20102,7 @@
         "birthYear": 1939,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 86
+        "age": 87
       },
       {
         "name": "Dennis Bell",
@@ -24378,7 +24378,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Bruce Lake",
@@ -36049,7 +36049,7 @@
         "birthYear": 1920,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 105
+        "age": 106
       },
       {
         "name": "Neil Tompkins",
@@ -42241,7 +42241,7 @@
         "birthYear": 1917,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 108
+        "age": 109
       },
       {
         "name": "Norm Bussell",
@@ -47064,7 +47064,7 @@
         "birthYear": 1917,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 108
+        "age": 109
       },
       {
         "name": "Arthur Clements",
@@ -51569,7 +51569,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Tony Bull",
@@ -53193,7 +53193,7 @@
         "birthYear": 1892,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Vern Moore",
@@ -64593,7 +64593,7 @@
         "birthYear": 1916,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 109
+        "age": 110
       },
       {
         "name": "Ray Bamford",
@@ -68563,7 +68563,7 @@
         "birthYear": 1924,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 101
+        "age": 102
       },
       {
         "name": "Geoff Strang",
@@ -70341,7 +70341,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Ian Hayden",
@@ -77309,7 +77309,7 @@
         "birthYear": 1981,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 44
+        "age": 45
       },
       {
         "name": "Ben Paton",
@@ -79843,7 +79843,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Frank Sutherland",
@@ -87242,7 +87242,7 @@
         "birthYear": 1971,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 54
+        "age": 55
       },
       {
         "name": "Dean Matthews",
@@ -89543,7 +89543,7 @@
         "birthYear": 1938,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 87
+        "age": 88
       },
       {
         "name": "Ken Colvin",
@@ -89746,7 +89746,7 @@
         "birthYear": 1926,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 99
+        "age": 100
       },
       {
         "name": "Clem Goonan",
@@ -96172,7 +96172,7 @@
         "birthYear": 1932,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 93
+        "age": 94
       },
       {
         "name": "Richie Green",
@@ -96389,7 +96389,7 @@
         "birthYear": 1968,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 57
+        "age": 58
       },
       {
         "name": "Andrew Thomson",
@@ -100404,7 +100404,7 @@
         "birthYear": 1968,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 57
+        "age": 58
       },
       {
         "name": "Gordon Casey",
@@ -102644,7 +102644,7 @@
         "birthYear": 1904,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 121
+        "age": 122
       },
       {
         "name": "Don Henderson",
@@ -103827,7 +103827,7 @@
         "birthYear": 1923,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 102
+        "age": 103
       },
       {
         "name": "Peter Wood",
@@ -106732,7 +106732,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 23,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Ron Paternoster",
