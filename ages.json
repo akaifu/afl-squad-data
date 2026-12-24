@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:01:28Z",
+  "generatedAt": "2026-12-24T23:58:48Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.54,
   "unresolvedPlayers": [
@@ -4322,7 +4322,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Jim Francis",
@@ -7794,7 +7794,7 @@
         "birthYear": 1897,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 128
+        "age": 129
       },
       {
         "name": "Wally Mutimer",
@@ -8242,7 +8242,7 @@
         "birthYear": 1988,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 37
+        "age": 38
       },
       {
         "name": "Sam Jacobs",
@@ -10622,7 +10622,7 @@
         "birthYear": 1913,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Frank Finn",
@@ -12864,7 +12864,7 @@
         "birthYear": 1948,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 77
+        "age": 78
       },
       {
         "name": "Nick Maxwell",
@@ -16294,7 +16294,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Bill Unwin",
@@ -18548,7 +18548,7 @@
         "birthYear": 1924,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 101
+        "age": 102
       },
       {
         "name": "Max Horder",
@@ -19661,7 +19661,7 @@
         "birthYear": 1984,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 41
+        "age": 42
       },
       {
         "name": "Anthony Corrie",
@@ -23657,7 +23657,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Archie Roberts",
@@ -24889,7 +24889,7 @@
         "birthYear": 1917,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 108
+        "age": 109
       },
       {
         "name": "Bob Suter",
@@ -25379,7 +25379,7 @@
         "birthYear": 2006,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 19
+        "age": 20
       },
       {
         "name": "Edgar Croft",
@@ -26765,7 +26765,7 @@
         "birthYear": 1929,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 96
+        "age": 97
       },
       {
         "name": "Barry Colliver",
@@ -27017,7 +27017,7 @@
         "birthYear": 1931,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Garry Fenton",
@@ -28221,7 +28221,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Dick Clough",
@@ -30141,7 +30141,7 @@
         "birthYear": 1993,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Kepler Bradley",
@@ -35433,7 +35433,7 @@
         "birthYear": 1950,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 75
+        "age": 76
       },
       {
         "name": "David Armour",
@@ -35916,7 +35916,7 @@
         "birthYear": 1873,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 152
+        "age": 153
       },
       {
         "name": "Alf Pontin",
@@ -36364,7 +36364,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Garnet Lamb",
@@ -40795,7 +40795,7 @@
         "birthYear": 2004,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 21
+        "age": 22
       },
       {
         "name": "Bobby Hill",
@@ -44628,7 +44628,7 @@
         "birthYear": 1954,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 71
+        "age": 72
       },
       {
         "name": "Kelvin Steel",
@@ -45188,7 +45188,7 @@
         "birthYear": 1939,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 86
+        "age": 87
       },
       {
         "name": "Peter Bennett",
@@ -50225,7 +50225,7 @@
         "birthYear": 1955,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 70
+        "age": 71
       },
       {
         "name": "Dean Kent",
@@ -52395,7 +52395,7 @@
         "birthYear": 1889,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 136
+        "age": 137
       },
       {
         "name": "Eric Tonkin",
@@ -55517,7 +55517,7 @@
         "birthYear": 1949,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 76
+        "age": 77
       },
       {
         "name": "John Cumming",
@@ -59462,7 +59462,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Doug Farrant",
@@ -64026,7 +64026,7 @@
         "birthYear": 1905,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Frank Ludlow",
@@ -65628,7 +65628,7 @@
         "birthYear": 1978,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 47
+        "age": 48
       },
       {
         "name": "Darcy Byrne-Jones",
@@ -67387,7 +67387,7 @@
         "birthYear": 1947,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 78
+        "age": 79
       },
       {
         "name": "Roger Dean",
@@ -67646,7 +67646,7 @@
         "birthYear": 1981,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 44
+        "age": 45
       },
       {
         "name": "Andrew Kellaway",
@@ -67856,7 +67856,7 @@
         "birthYear": 1904,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 121
+        "age": 122
       },
       {
         "name": "Bill Morris",
@@ -68045,7 +68045,7 @@
         "birthYear": 1905,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Mick Malthouse",
@@ -69837,7 +69837,7 @@
         "birthYear": 1954,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 71
+        "age": 72
       },
       {
         "name": "Neil Peart",
