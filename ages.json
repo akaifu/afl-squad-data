@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:13:20Z",
+  "generatedAt": "2026-12-24T00:01:28Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.54,
   "unresolvedPlayers": [
@@ -81439,7 +81439,7 @@
         "birthYear": 1924,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 101
+        "age": 102
       },
       {
         "name": "Laurie Carroll",
@@ -81845,7 +81845,7 @@
         "birthYear": 1983,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 42
+        "age": 43
       },
       {
         "name": "Matthew Clarke",
@@ -82132,7 +82132,7 @@
         "birthYear": 1875,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 150
+        "age": 151
       },
       {
         "name": "Peter Brady",
@@ -84743,7 +84743,7 @@
         "birthYear": 1874,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 151
+        "age": 152
       },
       {
         "name": "Charlie Cox",
@@ -86549,7 +86549,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Arthur Newbound",
@@ -88598,7 +88598,7 @@
         "birthYear": 1914,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 111
+        "age": 112
       },
       {
         "name": "Callum Sinclair",
@@ -92252,7 +92252,7 @@
         "birthYear": 1949,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 76
+        "age": 77
       },
       {
         "name": "Jim Wilkinson",
@@ -93302,7 +93302,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Toner Hosking",
@@ -95108,7 +95108,7 @@
         "birthYear": 1942,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 83
+        "age": 84
       },
       {
         "name": "Ray Dawson",
@@ -96466,7 +96466,7 @@
         "birthYear": 2000,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 25
+        "age": 26
       },
       {
         "name": "Lachlan McAndrew",
@@ -101062,7 +101062,7 @@
         "birthYear": 1993,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Ron Grove",
@@ -104870,7 +104870,7 @@
         "birthYear": 1914,
         "birthMonth": 12,
         "birthDay": 24,
-        "age": 111
+        "age": 112
       },
       {
         "name": "Don Wilson",
