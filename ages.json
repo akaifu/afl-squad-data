@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T23:58:48Z",
+  "generatedAt": "2026-12-25T23:45:13Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
-  "leagueAverageAge": 85.54,
+  "leagueAverageAge": 85.55,
   "unresolvedPlayers": [
     "Aidan McCartney",
     "Alex Mirkov",
@@ -828,7 +828,7 @@
         "birthYear": 1982,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 43
+        "age": 44
       },
       {
         "name": "Ned McHenry",
@@ -4686,7 +4686,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Norman Clark",
@@ -9089,7 +9089,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Eddie Prescott",
@@ -10055,7 +10055,7 @@
         "birthYear": 1886,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 139
+        "age": 140
       },
       {
         "name": "Clarrie Uren",
@@ -12267,7 +12267,7 @@
         "birthYear": 1907,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 118
+        "age": 119
       },
       {
         "name": "Bill Flynn",
@@ -13858,7 +13858,7 @@
         "birthYear": 1950,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 75
+        "age": 76
       },
       {
         "name": "Charles Tyson",
@@ -17407,7 +17407,7 @@
         "birthYear": 1880,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 145
+        "age": 146
       },
       {
         "name": "Fred Stancliffe",
@@ -22621,7 +22621,7 @@
         "birthYear": 1909,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 116
+        "age": 117
       },
       {
         "name": "Jim Heenan",
@@ -23391,7 +23391,7 @@
         "birthYear": 1925,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 100
+        "age": 101
       },
       {
         "name": "Stewart Crameri",
@@ -24959,7 +24959,7 @@
         "birthYear": 1907,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 118
+        "age": 119
       },
       {
         "name": "Norm McDermott",
@@ -26261,7 +26261,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Charlie Haigbloom",
@@ -27878,7 +27878,7 @@
         "birthYear": 1898,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 127
+        "age": 128
       },
       {
         "name": "Harry Harrison",
@@ -28844,7 +28844,7 @@
         "birthYear": 1882,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 143
+        "age": 144
       },
       {
         "name": "Edwin McDonald",
@@ -32661,7 +32661,7 @@
         "birthYear": 1879,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 146
+        "age": 147
       },
       {
         "name": "Edward Baker",
@@ -35748,7 +35748,7 @@
         "birthYear": 1943,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 82
+        "age": 83
       },
       {
         "name": "Ian Lewtas",
@@ -37421,7 +37421,7 @@
         "birthYear": 1879,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 146
+        "age": 147
       },
       {
         "name": "Bill Moodie",
@@ -38590,7 +38590,7 @@
         "birthYear": 1868,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 157
+        "age": 158
       },
       {
         "name": "Jack Sharkey",
@@ -44082,7 +44082,7 @@
         "birthYear": 1898,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 127
+        "age": 128
       },
       {
         "name": "Fred Barker",
@@ -44831,7 +44831,7 @@
         "birthYear": 1956,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 69
+        "age": 70
       },
       {
         "name": "Russell Shields",
@@ -47624,7 +47624,7 @@
         "birthYear": 1988,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 37
+        "age": 38
       },
       {
         "name": "Jarrad Boumann",
@@ -52591,7 +52591,7 @@
         "birthYear": 1880,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 145
+        "age": 146
       },
       {
         "name": "Henry Wright",
@@ -54663,7 +54663,7 @@
         "birthYear": 1892,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Lou Salvana",
@@ -56483,7 +56483,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Bob Abernethy",
@@ -57169,7 +57169,7 @@
         "birthYear": 1880,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 145
+        "age": 146
       },
       {
         "name": "Artie McSpeerin",
@@ -68423,7 +68423,7 @@
         "birthYear": 1931,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Robert Wiley",
@@ -70005,7 +70005,7 @@
         "birthYear": 1922,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 103
+        "age": 104
       },
       {
         "name": "Craig Stewart",
@@ -71174,7 +71174,7 @@
         "birthYear": 1967,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 58
+        "age": 59
       },
       {
         "name": "Justin Blumfield",
@@ -71370,7 +71370,7 @@
         "birthYear": 1907,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 118
+        "age": 119
       },
       {
         "name": "Gerry Hayes",
@@ -73365,7 +73365,7 @@
         "birthYear": 1923,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 102
+        "age": 103
       },
       {
         "name": "Len Gardner",
@@ -75479,7 +75479,7 @@
         "birthYear": 1918,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 107
+        "age": 108
       },
       {
         "name": "Alan Nutter",
@@ -79794,7 +79794,7 @@
         "birthYear": 1874,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 151
+        "age": 152
       },
       {
         "name": "Mal Markillie",
@@ -80235,7 +80235,7 @@
         "birthYear": 1922,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 103
+        "age": 104
       },
       {
         "name": "Graeme Lee",
@@ -84316,7 +84316,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Reg Drew",
@@ -87270,7 +87270,7 @@
         "birthYear": 1987,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 38
+        "age": 39
       },
       {
         "name": "Colm Begley",
@@ -99678,7 +99678,7 @@
         "birthYear": 1992,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 33
+        "age": 34
       },
       {
         "name": "Angus Dewar",
@@ -103253,7 +103253,7 @@
         "birthYear": 1934,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 91
+        "age": 92
       },
       {
         "name": "Charlie Stewart",
@@ -103659,7 +103659,7 @@
         "birthYear": 1934,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 91
+        "age": 92
       },
       {
         "name": "Don Darcey",
@@ -106242,7 +106242,7 @@
         "birthYear": 1919,
         "birthMonth": 12,
         "birthDay": 25,
-        "age": 106
+        "age": 107
       },
       {
         "name": "Bill Shaw",
