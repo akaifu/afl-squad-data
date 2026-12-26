@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:45:13Z",
+  "generatedAt": "2026-12-26T23:26:46Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.55,
   "unresolvedPlayers": [
@@ -198,7 +198,7 @@
         "birthYear": 1976,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 49
+        "age": 50
       },
       {
         "name": "Brodie Smith",
@@ -4301,7 +4301,7 @@
         "birthYear": 1946,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 79
+        "age": 80
       },
       {
         "name": "Adrian Gallagher",
@@ -7094,7 +7094,7 @@
         "birthYear": 1906,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 119
+        "age": 120
       },
       {
         "name": "Harry Sullivan",
@@ -8984,7 +8984,7 @@
         "birthYear": 1927,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Tony Walsh",
@@ -11490,7 +11490,7 @@
         "birthYear": 1919,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 106
+        "age": 107
       },
       {
         "name": "Adam Inglis",
@@ -18842,7 +18842,7 @@
         "birthYear": 1956,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 69
+        "age": 70
       },
       {
         "name": "Russell Jessop",
@@ -19451,7 +19451,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Clem Morden",
@@ -21319,7 +21319,7 @@
         "birthYear": 1880,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 145
+        "age": 146
       },
       {
         "name": "Len Bowe",
@@ -21613,7 +21613,7 @@
         "birthYear": 1906,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 119
+        "age": 120
       },
       {
         "name": "Nathan Lovett-Murray",
@@ -24126,7 +24126,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Fred Robinson",
@@ -25218,7 +25218,7 @@
         "birthYear": 1943,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 82
+        "age": 83
       },
       {
         "name": "Ken Hogan",
@@ -25288,7 +25288,7 @@
         "birthYear": 1975,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 50
+        "age": 51
       },
       {
         "name": "Jarrod Atkinson",
@@ -26128,7 +26128,7 @@
         "birthYear": 1911,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 114
+        "age": 115
       },
       {
         "name": "Ray Finn",
@@ -27087,7 +27087,7 @@
         "birthYear": 1879,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 146
+        "age": 147
       },
       {
         "name": "Alf Gray",
@@ -27227,7 +27227,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Tom Bawden",
@@ -28515,7 +28515,7 @@
         "birthYear": 1920,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 105
+        "age": 106
       },
       {
         "name": "Ken Collicoat",
@@ -29026,7 +29026,7 @@
         "birthYear": 1893,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 132
+        "age": 133
       },
       {
         "name": "Henry Elkington",
@@ -29040,7 +29040,7 @@
         "birthYear": 1891,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 134
+        "age": 135
       },
       {
         "name": "Harold Day",
@@ -33081,7 +33081,7 @@
         "birthYear": 1878,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 147
+        "age": 148
       },
       {
         "name": "Jim Flynn",
@@ -49896,7 +49896,7 @@
         "birthYear": 1930,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Henry Coles",
@@ -54061,7 +54061,7 @@
         "birthYear": 1947,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 78
+        "age": 79
       },
       {
         "name": "John Forster",
@@ -55356,7 +55356,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 124
+        "age": 125
       },
       {
         "name": "George Simmonds",
@@ -56609,7 +56609,7 @@
         "birthYear": 1913,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Len Catton",
@@ -64411,7 +64411,7 @@
         "birthYear": 1899,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 126
+        "age": 127
       },
       {
         "name": "Ray Harper",
@@ -64747,7 +64747,7 @@
         "birthYear": 1935,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 90
+        "age": 91
       },
       {
         "name": "Keith Hollands",
@@ -71216,7 +71216,7 @@
         "birthYear": 1942,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 83
+        "age": 84
       },
       {
         "name": "John Richmond",
@@ -73596,7 +73596,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Jim Lacey",
@@ -77190,7 +77190,7 @@
         "birthYear": 1943,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 82
+        "age": 83
       },
       {
         "name": "Kain Taylor",
@@ -80081,7 +80081,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Norm Raines",
@@ -84211,7 +84211,7 @@
         "birthYear": 1892,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Rowley Smith",
@@ -85058,7 +85058,7 @@
         "birthYear": 1892,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 133
+        "age": 134
       },
       {
         "name": "Eddie OBrien",
@@ -89109,7 +89109,7 @@
         "birthYear": 1906,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 119
+        "age": 120
       },
       {
         "name": "Kevin Hilet",
@@ -90348,7 +90348,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Bert Beard",
@@ -91321,7 +91321,7 @@
         "birthYear": 1943,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 82
+        "age": 83
       },
       {
         "name": "Matthew Lloyd",
@@ -91839,7 +91839,7 @@
         "birthYear": 1930,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Bob Atkinson",
@@ -92007,7 +92007,7 @@
         "birthYear": 1905,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Alf Hedge",
@@ -95668,7 +95668,7 @@
         "birthYear": 1986,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 39
+        "age": 40
       },
       {
         "name": "Marc Sheather",
@@ -102973,7 +102973,7 @@
         "birthYear": 1943,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 82
+        "age": 83
       },
       {
         "name": "Bob Gray",
@@ -104695,7 +104695,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 26,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Joe Lukeman",
