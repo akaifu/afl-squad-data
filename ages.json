@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:49:06Z",
+  "generatedAt": "2026-12-30T01:14:07Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.56,
   "unresolvedPlayers": [
@@ -1787,7 +1787,7 @@
         "birthYear": 1980,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 45
+        "age": 46
       },
       {
         "name": "Jacob Schuback",
@@ -9026,7 +9026,7 @@
         "birthYear": 1971,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 54
+        "age": 55
       },
       {
         "name": "Stephen OReilly",
@@ -14117,7 +14117,7 @@
         "birthYear": 1953,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 72
+        "age": 73
       },
       {
         "name": "Sharrod Wellingham",
@@ -15986,7 +15986,7 @@
         "birthYear": 1961,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 64
+        "age": 65
       },
       {
         "name": "Andrew Dimattina",
@@ -21046,7 +21046,7 @@
         "birthYear": 1957,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 68
+        "age": 69
       },
       {
         "name": "Dick Reynolds",
@@ -21102,7 +21102,7 @@
         "birthYear": 1977,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 48
+        "age": 49
       },
       {
         "name": "Don McKenzie",
@@ -29271,7 +29271,7 @@
         "birthYear": 1913,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Don Howard",
@@ -29369,7 +29369,7 @@
         "birthYear": 1937,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Bill Lieschke",
@@ -30687,7 +30687,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Michael Brown",
@@ -33214,7 +33214,7 @@
         "birthYear": 1988,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 37
+        "age": 38
       },
       {
         "name": "Shannon Neale",
@@ -34320,7 +34320,7 @@
         "birthYear": 1948,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 77
+        "age": 78
       },
       {
         "name": "Shane Kersten",
@@ -37337,7 +37337,7 @@
         "birthYear": 1936,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 89
+        "age": 90
       },
       {
         "name": "Clif Palmer",
@@ -41632,7 +41632,7 @@
         "birthYear": 1988,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 37
+        "age": 38
       },
       {
         "name": "Ben Dixon",
@@ -43186,7 +43186,7 @@
         "birthYear": 1905,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 120
+        "age": 121
       },
       {
         "name": "Gordon Anderson",
@@ -43466,7 +43466,7 @@
         "birthYear": 1900,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 125
+        "age": 126
       },
       {
         "name": "Alex McDonald",
@@ -48328,7 +48328,7 @@
         "birthYear": 1991,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 34
+        "age": 35
       },
       {
         "name": "Jim Stynes",
@@ -50421,7 +50421,7 @@
         "birthYear": 1875,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 150
+        "age": 151
       },
       {
         "name": "Tommy Ryan",
@@ -58174,7 +58174,7 @@
         "birthYear": 1967,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 58
+        "age": 59
       },
       {
         "name": "Shaun Atley",
@@ -58475,7 +58475,7 @@
         "birthYear": 1952,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 73
+        "age": 74
       },
       {
         "name": "Lachlan Hansen",
@@ -60127,7 +60127,7 @@
         "birthYear": 1954,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 71
+        "age": 72
       },
       {
         "name": "Shaun Smith",
@@ -62507,7 +62507,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Roland Crosby",
@@ -62626,7 +62626,7 @@
         "birthYear": 1911,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 114
+        "age": 115
       },
       {
         "name": "Frank Penney",
@@ -65069,7 +65069,7 @@
         "birthYear": 1908,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 117
+        "age": 118
       },
       {
         "name": "Ken Bracken",
@@ -87067,7 +87067,7 @@
         "birthYear": 1922,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 103
+        "age": 104
       },
       {
         "name": "Rodney Slate",
@@ -87737,7 +87737,7 @@
         "birthYear": 1999,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 26
+        "age": 27
       },
       {
         "name": "Nick Blakey",
@@ -92700,7 +92700,7 @@
         "birthYear": 1885,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Bill Pearson",
@@ -93624,7 +93624,7 @@
         "birthYear": 1952,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 73
+        "age": 74
       },
       {
         "name": "Daryl Vernon",
@@ -96396,7 +96396,7 @@
         "birthYear": 1972,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 53
+        "age": 54
       },
       {
         "name": "Aldo Dipetta",
@@ -101958,7 +101958,7 @@
         "birthYear": 1952,
         "birthMonth": 12,
         "birthDay": 30,
-        "age": 73
+        "age": 74
       },
       {
         "name": "Murray Rance",
