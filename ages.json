@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:14:07Z",
+  "generatedAt": "2026-12-31T00:56:23Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
   "leagueAverageAge": 85.56,
   "unresolvedPlayers": [
@@ -681,7 +681,7 @@
         "birthYear": 1999,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 26
+        "age": 27
       },
       {
         "name": "Max Michalanney",
@@ -2456,7 +2456,7 @@
         "birthYear": 2003,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 22
+        "age": 23
       },
       {
         "name": "Matthew Leuenberger",
@@ -3667,7 +3667,7 @@
         "birthYear": 1997,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 28
+        "age": 29
       },
       {
         "name": "Sam Skinner",
@@ -4623,7 +4623,7 @@
         "birthYear": 1959,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 66
+        "age": 67
       },
       {
         "name": "Jon Dorotich",
@@ -9040,7 +9040,7 @@
         "birthYear": 1952,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 73
+        "age": 74
       },
       {
         "name": "Callum Chambers",
@@ -11063,7 +11063,7 @@
         "birthYear": 1948,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 77
+        "age": 78
       },
       {
         "name": "Lance Styles",
@@ -12407,7 +12407,7 @@
         "birthYear": 1931,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 94
+        "age": 95
       },
       {
         "name": "Noel Evans",
@@ -18247,7 +18247,7 @@
         "birthYear": 1884,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 141
+        "age": 142
       },
       {
         "name": "Herbert Cheffers",
@@ -26590,7 +26590,7 @@
         "birthYear": 1953,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 72
+        "age": 73
       },
       {
         "name": "Craig Barbary",
@@ -26793,7 +26793,7 @@
         "birthYear": 1937,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Max Byers",
@@ -29546,7 +29546,7 @@
         "birthYear": 1981,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 44
+        "age": 45
       },
       {
         "name": "Aaron Sandilands",
@@ -42689,7 +42689,7 @@
         "birthYear": 1930,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Xavier Ellis",
@@ -54376,7 +54376,7 @@
         "birthYear": 1881,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Alf Tredinnick",
@@ -54978,7 +54978,7 @@
         "birthYear": 1889,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 136
+        "age": 137
       },
       {
         "name": "Cliff Burge",
@@ -58258,7 +58258,7 @@
         "birthYear": 1970,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 55
+        "age": 56
       },
       {
         "name": "Corey McKernan",
@@ -58643,7 +58643,7 @@
         "birthYear": 1995,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 30
+        "age": 31
       },
       {
         "name": "David Hale",
@@ -64754,7 +64754,7 @@
         "birthYear": 1939,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 86
+        "age": 87
       },
       {
         "name": "Ian McGregor",
@@ -68612,7 +68612,7 @@
         "birthYear": 1988,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 37
+        "age": 38
       },
       {
         "name": "Jack Scott",
@@ -72413,7 +72413,7 @@
         "birthYear": 1910,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 115
+        "age": 116
       },
       {
         "name": "Cyril OBrien",
@@ -76105,7 +76105,7 @@
         "birthYear": 1913,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 112
+        "age": 113
       },
       {
         "name": "Alan Morrow",
@@ -77890,7 +77890,7 @@
         "birthYear": 1959,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 66
+        "age": 67
       },
       {
         "name": "Gilbert McAdam",
@@ -79710,7 +79710,7 @@
         "birthYear": 1920,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 105
+        "age": 106
       },
       {
         "name": "Alan Stevens",
@@ -87947,7 +87947,7 @@
         "birthYear": 1938,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 87
+        "age": 88
       },
       {
         "name": "John Austin",
@@ -96130,7 +96130,7 @@
         "birthYear": 1920,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 105
+        "age": 106
       },
       {
         "name": "Frank Palmer",
@@ -101153,7 +101153,7 @@
         "birthYear": 1941,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Ian Low",
@@ -102966,7 +102966,7 @@
         "birthYear": 1937,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Jack Greenwood",
@@ -105304,7 +105304,7 @@
         "birthYear": 1901,
         "birthMonth": 12,
         "birthDay": 31,
-        "age": 124
+        "age": 125
       },
       {
         "name": "Joe Knott",
