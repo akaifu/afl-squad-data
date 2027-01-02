@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T01:15:08Z",
+  "generatedAt": "2027-01-02T01:07:49Z",
   "note": "Age is primarily calculated from AFL Tables birthdate data (players who've played at least one senior game). Players on the current squad list who AFL Tables has no record for (typically new draftees who haven't debuted yet) are gap-filled from Draft Guru's draft-order records where possible - these are marked source:'draftguru_gapfill'. A player with no age at all means neither source has them, which can happen for very recent or obscure signings.",
-  "leagueAverageAge": 85.56,
+  "leagueAverageAge": 85.57,
   "unresolvedPlayers": [
     "Aidan McCartney",
     "Alex Mirkov",
@@ -1402,7 +1402,7 @@
         "birthYear": 1993,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 33
+        "age": 34
       },
       {
         "name": "Bruce Lindner",
@@ -3471,7 +3471,7 @@
         "birthYear": 1985,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 41
+        "age": 42
       },
       {
         "name": "Jarrad Jansen",
@@ -4742,7 +4742,7 @@
         "birthYear": 1913,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 113
+        "age": 114
       },
       {
         "name": "Jack Mills",
@@ -4910,7 +4910,7 @@
         "birthYear": 1886,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 140
+        "age": 141
       },
       {
         "name": "Charlie Fisher",
@@ -4987,7 +4987,7 @@
         "birthYear": 1963,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 63
+        "age": 64
       },
       {
         "name": "Jeff Garlett",
@@ -7500,7 +7500,7 @@
         "birthYear": 1867,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 159
+        "age": 160
       },
       {
         "name": "George Calwell",
@@ -9859,7 +9859,7 @@
         "birthYear": 1903,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 123
+        "age": 124
       },
       {
         "name": "Ernie Sheil",
@@ -10853,7 +10853,7 @@
         "birthYear": 1882,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 144
+        "age": 145
       },
       {
         "name": "Norm Hogg",
@@ -12640,7 +12640,7 @@
         "birthYear": 1991,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 35
+        "age": 36
       },
       {
         "name": "Tony Shaw",
@@ -15818,7 +15818,7 @@
         "birthYear": 1994,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Con McCormack",
@@ -16903,7 +16903,7 @@
         "birthYear": 1918,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 108
+        "age": 109
       },
       {
         "name": "Fred West",
@@ -24952,7 +24952,7 @@
         "birthYear": 1895,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 131
+        "age": 132
       },
       {
         "name": "Frank Ford",
@@ -26135,7 +26135,7 @@
         "birthYear": 1926,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 100
+        "age": 101
       },
       {
         "name": "Ray Bower",
@@ -28249,7 +28249,7 @@
         "birthYear": 1889,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 137
+        "age": 138
       },
       {
         "name": "Charlie Hay",
@@ -36203,7 +36203,7 @@
         "birthYear": 1894,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 132
+        "age": 133
       },
       {
         "name": "Andy Carroll",
@@ -37015,7 +37015,7 @@
         "birthYear": 1927,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 99
+        "age": 100
       },
       {
         "name": "Charlie King",
@@ -40263,7 +40263,7 @@
         "birthYear": 1992,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 34
+        "age": 35
       },
       {
         "name": "Jackson Allen",
@@ -41450,7 +41450,7 @@
         "birthYear": 1963,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 63
+        "age": 64
       },
       {
         "name": "Don Scott",
@@ -44012,7 +44012,7 @@
         "birthYear": 1940,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 86
+        "age": 87
       },
       {
         "name": "Kevin Ablett",
@@ -46357,7 +46357,7 @@
         "birthYear": 1981,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 45
+        "age": 46
       },
       {
         "name": "Rhan Hooper",
@@ -51884,7 +51884,7 @@
         "birthYear": 1994,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Wally Steele",
@@ -53375,7 +53375,7 @@
         "birthYear": 1942,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 84
+        "age": 85
       },
       {
         "name": "Ken Osborne",
@@ -53585,7 +53585,7 @@
         "birthYear": 1955,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 71
+        "age": 72
       },
       {
         "name": "Ken Roberts",
@@ -54852,7 +54852,7 @@
         "birthYear": 1958,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 68
+        "age": 69
       },
       {
         "name": "Ian Todd",
@@ -58314,7 +58314,7 @@
         "birthYear": 1938,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Malcolm Blight",
@@ -58720,7 +58720,7 @@
         "birthYear": 1928,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Gerald Eastmure",
@@ -58818,7 +58818,7 @@
         "birthYear": 1912,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 114
+        "age": 115
       },
       {
         "name": "Jack Edwards",
@@ -65027,7 +65027,7 @@
         "birthYear": 1905,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 121
+        "age": 122
       },
       {
         "name": "Neal Thompson",
@@ -66426,7 +66426,7 @@
         "birthYear": 2002,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 24
+        "age": 25
       },
       {
         "name": "Joe Berry",
@@ -66839,7 +66839,7 @@
         "birthYear": 1994,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Xavier Bamert",
@@ -70152,7 +70152,7 @@
         "birthYear": 1928,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 98
+        "age": 99
       },
       {
         "name": "Mick Erwin",
@@ -72070,7 +72070,7 @@
         "birthYear": 1946,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 80
+        "age": 81
       },
       {
         "name": "Tom Garland",
@@ -72322,7 +72322,7 @@
         "birthYear": 1981,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 45
+        "age": 46
       },
       {
         "name": "Addam Maric",
@@ -74653,7 +74653,7 @@
         "birthYear": 1904,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 122
+        "age": 123
       },
       {
         "name": "Les Stainsby",
@@ -80347,7 +80347,7 @@
         "birthYear": 1931,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 95
+        "age": 96
       },
       {
         "name": "Max Mitchinson",
@@ -80431,7 +80431,7 @@
         "birthYear": 1991,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 35
+        "age": 36
       },
       {
         "name": "Koby Stevens",
@@ -82734,7 +82734,7 @@
         "birthYear": 1938,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 88
+        "age": 89
       },
       {
         "name": "Max Pitt",
@@ -83700,7 +83700,7 @@
         "birthYear": 1905,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 121
+        "age": 122
       },
       {
         "name": "Alec Proudfoot",
@@ -94093,7 +94093,7 @@
         "birthYear": 1873,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 153
+        "age": 154
       },
       {
         "name": "Charlie Haigbloom",
@@ -94394,7 +94394,7 @@
         "birthYear": 1996,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 30
+        "age": 31
       },
       {
         "name": "Ryley Stoddart",
@@ -96228,7 +96228,7 @@
         "birthYear": 1940,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 86
+        "age": 87
       },
       {
         "name": "Neville Forge",
@@ -99545,7 +99545,7 @@
         "birthYear": 1994,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 32
+        "age": 33
       },
       {
         "name": "Francis Watson",
@@ -101608,7 +101608,7 @@
         "birthYear": 1907,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 119
+        "age": 120
       },
       {
         "name": "Bob Flanigan",
@@ -106319,7 +106319,7 @@
         "birthYear": 1930,
         "birthMonth": 1,
         "birthDay": 2,
-        "age": 96
+        "age": 97
       },
       {
         "name": "Ian Foreman",
